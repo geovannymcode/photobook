@@ -3,7 +3,7 @@ ruby "3.3.13"
 
 gem "rails", "~> 8.1.4"
 gem "sqlite3", "~> 2.0"
-gem "puma", "~> 8.0"
+gem "puma", "~> 8.1"
 gem "propshaft"
 gem "devise", "~> 5.0.4"
 gem "jbuilder"
