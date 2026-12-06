@@ -3,11 +3,11 @@ ruby "3.3.13"
 
 gem "rails", "~> 8.1.4"
 gem "sqlite3", "~> 2.0"
-gem "puma", "~> 8.0"
+gem "puma", "~> 8.1", ">= 8.1.4"
 gem "propshaft"
 gem "devise", "~> 5.0.4"
 gem "jbuilder"
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 # Used directly by Post validations and Active Storage; optional in image_processing 2.x.
 gem "ruby-vips", "~> 2.3", require: "vips"
 
