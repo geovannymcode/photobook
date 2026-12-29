@@ -2,7 +2,7 @@ source "https://rubygems.org"
 ruby "3.3.13"
 
 gem "rails", "~> 8.1.4"
-gem "sqlite3", "~> 2.0"
+gem "sqlite3", "~> 2.11"
 gem "puma", "~> 8.1", ">= 8.1.4"
 gem "propshaft"
 gem "devise", "~> 5.0.4"

@@ -285,7 +285,7 @@ GEM
       ffi (~> 1.12)
       logger
     securerandom (0.4.1)
-    sqlite3 (2.10.2)
+    sqlite3 (2.11.0)
       mini_portile2 (~> 2.8.0)
     thor (1.5.0)
     timeout (0.6.1)
@@ -324,7 +324,7 @@ DEPENDENCIES
   rspec-rails (~> 8.0)
   rubocop-rails-omakase
   ruby-vips (~> 2.3)
-  sqlite3 (~> 2.0)
+  sqlite3 (~> 2.11)
 
 RUBY VERSION
    ruby 3.3.13p207
